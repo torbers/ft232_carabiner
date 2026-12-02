@@ -40,19 +40,16 @@
       "footprint_values",
       "footprint_references",
       "tracks",
-      "drc_errors",
       "drawing_sheet",
       "bitmaps",
       "pads",
       "zones",
-      "drc_warnings",
-      "drc_exclusions",
       "locked_item_shadows",
       "conflict_shadows",
       "shapes",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffaf",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_fffdffaf",
     "zone_display_mode": 0
   },
   "git": {
@@ -106,7 +103,7 @@
       103,
       103,
       103,
-      0
+      51
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

@@ -8402,16 +8402,6 @@
 		)
 		(uuid "e2bbdc47-dce8-4065-b648-62a7be9cf003")
 	)
-	(text "todo:\ntx/rx LEDs\npower LEDs\nHV UPDI?\nstemma qt jst sh 4p\n"
-		(exclude_from_sim no)
-		(at -11.43 238.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ee078d9d-7c5b-40ef-93ab-1b6200af4a5f")
-	)
 	(text "Protocol circuit select"
 		(exclude_from_sim no)
 		(at 45.72 283.718 0)
@@ -9059,12 +9049,32 @@
 		(uuid "fe84bc2c-f8d5-42ad-8605-2e9ea8a88520")
 	)
 	(no_connect
+		(at 106.68 307.34)
+		(uuid "09ec855a-ca99-4ee3-b49a-e2b6b42747b8")
+	)
+	(no_connect
 		(at 243.84 231.14)
 		(uuid "0d9a0397-c619-4d4b-a74e-927a5bad3840")
 	)
 	(no_connect
+		(at 53.34 307.34)
+		(uuid "2baf229c-9713-4456-84fa-56b286162800")
+	)
+	(no_connect
 		(at 180.34 269.24)
 		(uuid "5392926e-ad22-4e97-be99-81dc277bd668")
+	)
+	(no_connect
+		(at 106.68 304.8)
+		(uuid "646a0066-938b-4125-9489-fe1c79da703a")
+	)
+	(no_connect
+		(at 53.34 304.8)
+		(uuid "65dad93c-e3b8-4fc4-b4a5-154d5fa8c4ca")
+	)
+	(no_connect
+		(at 106.68 294.64)
+		(uuid "7182c26b-4cce-48ab-9a11-4a0842ab5193")
 	)
 	(no_connect
 		(at 180.34 231.14)
@@ -9079,12 +9089,32 @@
 		(uuid "94772155-a26c-4b01-a738-560d666a53a8")
 	)
 	(no_connect
+		(at 106.68 292.1)
+		(uuid "982008e6-efe1-4a41-be40-3b7fa735553a")
+	)
+	(no_connect
+		(at 53.34 302.26)
+		(uuid "bd443ac7-109d-448c-af9a-41a6fd952365")
+	)
+	(no_connect
 		(at 53.34 48.26)
 		(uuid "c2727ab3-b941-4142-8189-7c17cf11f151")
 	)
 	(no_connect
+		(at 106.68 302.26)
+		(uuid "c59a27cc-1de0-47de-bfda-4a24b64c0a2f")
+	)
+	(no_connect
+		(at 53.34 292.1)
+		(uuid "d37b7a40-8f35-486e-b11a-4167bed8bb0f")
+	)
+	(no_connect
 		(at 53.34 63.5)
 		(uuid "ddea19c9-582e-4385-be4e-ebc9b1a8d045")
+	)
+	(no_connect
+		(at 53.34 294.64)
+		(uuid "ea9621b5-9f13-4608-b4fa-b428b7789604")
 	)
 	(wire
 		(pts
@@ -15698,16 +15728,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 302.26) (xy 106.68 302.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a75b2f98-fdb9-4213-ac03-af906a700134")
-	)
-	(wire
-		(pts
 			(xy 525.78 241.3) (xy 528.32 241.3)
 		)
 		(stroke
@@ -15785,16 +15805,6 @@
 			(type default)
 		)
 		(uuid "a936cb53-749f-4076-8817-862968bb41c1")
-	)
-	(wire
-		(pts
-			(xy 55.88 302.26) (xy 53.34 302.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9daf5f9-8a4b-4f94-baa8-7ddbab1ae888")
 	)
 	(wire
 		(pts
@@ -33280,85 +33290,6 @@
 			(project "carabiner_ft232"
 				(path "/6ef53f01-ae94-4ae9-9858-0073ebf45a7b"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V8")
-		(at 109.22 302.26 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26905bc4-b6a7-46a4-81cf-27461f5a8ad9")
-		(property "Reference" "#PWR0206"
-			(at 105.41 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LS_3V3"
-			(at 113.03 302.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 109.22 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "842fd4c8-c974-4755-8d3e-2d90df97e628")
-		)
-		(instances
-			(project "carabiner_ft232"
-				(path "/6ef53f01-ae94-4ae9-9858-0073ebf45a7b"
-					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -62544,85 +62475,6 @@
 			(project "carabiner_ft232"
 				(path "/6ef53f01-ae94-4ae9-9858-0073ebf45a7b"
 					(reference "#PWR0247")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V8")
-		(at 55.88 302.26 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f52decb9-d159-4b88-bab1-a0075f4a25a6")
-		(property "Reference" "#PWR0215"
-			(at 52.07 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LS_3V3"
-			(at 59.69 302.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 55.88 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 55.88 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "73fec222-6b1b-418d-8b99-46e98b422129")
-		)
-		(instances
-			(project "carabiner_ft232"
-				(path "/6ef53f01-ae94-4ae9-9858-0073ebf45a7b"
-					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
