@@ -13,7 +13,7 @@
       "shapes": 1.0,
       "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.6
+      "zones": 0.38999998569488525
     },
     "prototype_zone_fills": false,
     "selection_filter": {
@@ -31,23 +31,16 @@
     },
     "visible_items": [
       "vias",
-      "footprint_text",
-      "footprint_anchors",
       "ratsnest",
-      "grid",
       "footprints_front",
       "footprints_back",
-      "footprint_values",
-      "footprint_references",
       "tracks",
-      "drawing_sheet",
       "bitmaps",
       "pads",
       "zones",
       "locked_item_shadows",
       "conflict_shadows",
-      "shapes",
-      "ly_points"
+      "shapes"
     ],
     "visible_layers": "ffffffff_ffffffff_ffffffff_fffdffaf",
     "zone_display_mode": 0
